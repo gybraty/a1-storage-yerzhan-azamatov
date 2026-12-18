@@ -1,0 +1,25 @@
+md5 before: 5fb9a0ce8199028ba2cc6bd1f4e766b6  - bytes=896024224 
+10:22:44 NumLiveDataNodes=3 NumDeadDataNodes=0 StaleDataNodes=0 UnderReplicatedBlocks=0 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+10:22:44 STOP datanode2
+10:22:44 NumLiveDataNodes=3 NumDeadDataNodes=0 StaleDataNodes=0 UnderReplicatedBlocks=0 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+10:23:27 NumLiveDataNodes=3 NumDeadDataNodes=0 StaleDataNodes=1 UnderReplicatedBlocks=0 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+10:24:19 NumLiveDataNodes=2 NumDeadDataNodes=1 StaleDataNodes=1 UnderReplicatedBlocks=0 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+10:24:30 NumLiveDataNodes=2 NumDeadDataNodes=1 StaleDataNodes=0 UnderReplicatedBlocks=0 PendingReplicationBlocks=5 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+10:24:41 NumLiveDataNodes=2 NumDeadDataNodes=1 StaleDataNodes=0 UnderReplicatedBlocks=0 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+fsck with node down:
+Status: HEALTHY
+ Under-replicated blocks:	0 (0.0 %)
+ Missing blocks:		0
+md5 with node down: 5fb9a0ce8199028ba2cc6bd1f4e766b6  - bytes=896024224 
+10:27:07 setrep -w 3 /raw/one_month_128m.csv (timeout 60s)
+Replication 3 set: /raw/one_month_128m.csv
+Waiting for /raw/one_month_128m.csv .........10:28:08 setrep finished/timed out
+10:28:08 NumLiveDataNodes=2 NumDeadDataNodes=1 StaleDataNodes=0 UnderReplicatedBlocks=7 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+10:28:08 START datanode2
+10:28:08 NumLiveDataNodes=2 NumDeadDataNodes=1 StaleDataNodes=0 UnderReplicatedBlocks=7 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+10:28:19 NumLiveDataNodes=3 NumDeadDataNodes=0 StaleDataNodes=0 UnderReplicatedBlocks=0 PendingReplicationBlocks=2 ExcessBlocks=5 PendingDeletionBlocks=0 MissingBlocks=0
+10:28:29 NumLiveDataNodes=3 NumDeadDataNodes=0 StaleDataNodes=0 UnderReplicatedBlocks=0 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0
+md5 after return: 5fb9a0ce8199028ba2cc6bd1f4e766b6  - bytes=896024224 
+10:32:32 setrep back to 2
+10:32:32 NumLiveDataNodes=3 NumDeadDataNodes=0 StaleDataNodes=0 UnderReplicatedBlocks=0 PendingReplicationBlocks=0 ExcessBlocks=7 PendingDeletionBlocks=2 MissingBlocks=0
+10:32:42 NumLiveDataNodes=3 NumDeadDataNodes=0 StaleDataNodes=0 UnderReplicatedBlocks=0 PendingReplicationBlocks=0 ExcessBlocks=0 PendingDeletionBlocks=0 MissingBlocks=0

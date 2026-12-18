@@ -1,0 +1,10 @@
+CORE-SITE.XML_fs.defaultFS=hdfs://namenode:8020
+HDFS-SITE.XML_dfs.namenode.rpc-address=namenode:8020
+HDFS-SITE.XML_dfs.namenode.name.dir=/tmp/hadoop-root/dfs/name
+HDFS-SITE.XML_dfs.replication=2
+HDFS-SITE.XML_dfs.blocksize=67108864
+HDFS-SITE.XML_dfs.permissions.enabled=false
+HDFS-SITE.XML_dfs.heartbeat.interval=3
+HDFS-SITE.XML_dfs.namenode.heartbeat.recheck-interval=30000
+# JVM heap cap for NameNode and DataNodes (the default is 1/4 of the VM RAM for each process)
+HADOOP_HEAPSIZE_MAX=1g

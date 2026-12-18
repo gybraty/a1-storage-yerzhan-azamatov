@@ -1,0 +1,18 @@
+[
+ {
+  "stage": "small files",
+  "files": 5001,
+  "blocks": 5000,
+  "objects": 10002,
+  "bytes": 1500300,
+  "year_hourly_mb": 13142.6
+ },
+ {
+  "stage": "coalesce(1)",
+  "files": 2,
+  "blocks": 2,
+  "objects": 5,
+  "bytes": 750,
+  "year_hourly_mb": 6.6
+ }
+]

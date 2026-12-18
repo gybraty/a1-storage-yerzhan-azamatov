@@ -1,0 +1,14 @@
+### hdfs dfs -count /bench/small_files (dirs, files, bytes)
+           1         5001          258147679 /bench/small_files
+Status: HEALTHY
+ Total files:	5001
+ Total blocks (validated):	5000 (avg. block size 51629 B)
+ Average block replication:	2.0
+ Total files:	0
+### hdfs dfs -count /bench/compacted (dirs, files, bytes)
+           1            2          192392538 /bench/compacted
+Status: HEALTHY
+ Total files:	2
+ Total blocks (validated):	2 (avg. block size 96196269 B)
+ Average block replication:	2.0
+ Total files:	0

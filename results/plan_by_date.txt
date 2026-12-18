@@ -1,0 +1,16 @@
+== Physical Plan ==
+* ColumnarToRow (2)
++- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [20]: [VendorID#5347, tpep_pickup_datetime#5348, tpep_dropoff_datetime#5349, passenger_count#5350, trip_distance#5351, RatecodeID#5352, store_and_fwd_flag#5353, PULocationID#5354, DOLocationID#5355, payment_type#5356, fare_amount#5357, extra#5358, mta_tax#5359, tip_amount#5360, tolls_amount#5361, improvement_surcharge#5362, total_amount#5363, congestion_surcharge#5364, airport_fee#5365, pickup_date#5366]
+Batched: true
+Location: InMemoryFileIndex [hdfs://namenode:8020/bench/layout_by_date]
+PartitionFilters: [isnotnull(pickup_date#5366), (pickup_date#5366 >= 2019-02-04), (pickup_date#5366 <= 2019-02-10)]
+ReadSchema: struct<VendorID:int,tpep_pickup_datetime:timestamp,tpep_dropoff_datetime:timestamp,passenger_count:int,trip_distance:double,RatecodeID:int,store_and_fwd_flag:string,PULocationID:int,DOLocationID:int,payment_type:int,fare_amount:double,extra:double,mta_tax:double,tip_amount:double,tolls_amount:double,improvement_surcharge:double,total_amount:double,congestion_surcharge:double,airport_fee:double>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [20]: [VendorID#5347, tpep_pickup_datetime#5348, tpep_dropoff_datetime#5349, passenger_count#5350, trip_distance#5351, RatecodeID#5352, store_and_fwd_flag#5353, PULocationID#5354, DOLocationID#5355, payment_type#5356, fare_amount#5357, extra#5358, mta_tax#5359, tip_amount#5360, tolls_amount#5361, improvement_surcharge#5362, total_amount#5363, congestion_surcharge#5364, airport_fee#5365, pickup_date#5366]
+
+

@@ -1,0 +1,46 @@
+[
+ {
+  "fmt": "csv",
+  "codec": "none",
+  "query": "Q2",
+  "tasks": 85,
+  "input_mb": 5038.0,
+  "files read": "8",
+  "size of files read": "4.9 GiB",
+  "rows from scan": "44,657,636",
+  "partitions read": null
+ },
+ {
+  "fmt": "csv",
+  "codec": "none",
+  "query": "Q3",
+  "tasks": 85,
+  "input_mb": 5038.0,
+  "files read": "8",
+  "size of files read": "4.9 GiB",
+  "rows from scan": "1,830,598",
+  "partitions read": null
+ },
+ {
+  "fmt": "parquet",
+  "codec": "zstd",
+  "query": "Q2",
+  "tasks": 15,
+  "input_mb": 60.0,
+  "files read": "8",
+  "size of files read": "638.4 MiB",
+  "rows from scan": "44,657,636",
+  "partitions read": null
+ },
+ {
+  "fmt": "parquet",
+  "codec": "zstd",
+  "query": "Q3",
+  "tasks": 15,
+  "input_mb": 3.5,
+  "files read": "8",
+  "size of files read": "638.4 MiB",
+  "rows from scan": "2,360,000",
+  "partitions read": null
+ }
+]

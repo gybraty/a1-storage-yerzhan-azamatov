@@ -1,0 +1,196 @@
+### dfsadmin -report
+Configured Capacity: 1456421953536 (1.32 TB)
+Present Capacity: 1343428657152 (1.22 TB)
+DFS Remaining: 1343428583424 (1.22 TB)
+DFS Used: 73728 (72 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (3):
+
+Name: 172.18.0.4:9866 (bigdata-datanode1-1.bigdata_default)
+Hostname: datanode1
+Decommission Status : Normal
+Configured Capacity: 485473984512 (452.13 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 12928475136 (12.04 GB)
+DFS Remaining: 447809527808 (417.06 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.24%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Dec 18 05:22:05 UTC 2026
+Last Block Report: Fri Dec 18 05:20:50 UTC 2026
+Num of Blocks: 0
+
+
+Name: 172.18.0.5:9866 (bigdata-datanode3-1.bigdata_default)
+Hostname: datanode3
+Decommission Status : Normal
+Configured Capacity: 485473984512 (452.13 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 12928475136 (12.04 GB)
+DFS Remaining: 447809527808 (417.06 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.24%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Dec 18 05:22:05 UTC 2026
+Last Block Report: Fri Dec 18 05:20:50 UTC 2026
+Num of Blocks: 0
+
+
+Name: 172.18.0.6:9866 (bigdata-datanode2-1.bigdata_default)
+Hostname: datanode2
+Decommission Status : Normal
+Configured Capacity: 485473984512 (452.13 GB)
+DFS Used: 24576 (24 KB)
+Non DFS Used: 12928475136 (12.04 GB)
+DFS Remaining: 447809527808 (417.06 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.24%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Fri Dec 18 05:22:05 UTC 2026
+Last Block Report: Fri Dec 18 05:20:50 UTC 2026
+Num of Blocks: 0
+
+
+### one_month.csv
+one_month.csv size=896024224 blocksize=67108864 replication=2
+Connecting to namenode via http://namenode:9870/fsck?ugi=hadoop&files=1&blocks=1&locations=1&path=%2Fraw%2Fone_month.csv
+FSCK started by hadoop (auth:SIMPLE) from /172.18.0.2 for path /raw/one_month.csv at Fri Dec 18 05:22:30 UTC 2026
+
+/raw/one_month.csv 896024224 bytes, replicated: replication=2, 14 block(s):  OK
+0. BP-1213011852-172.18.0.2-1797571244342:blk_1073741825_1001 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-5f78b906-11eb-48b4-aac7-89eea8833a08,DISK]]
+1. BP-1213011852-172.18.0.2-1797571244342:blk_1073741826_1002 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+2. BP-1213011852-172.18.0.2-1797571244342:blk_1073741827_1003 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-5f78b906-11eb-48b4-aac7-89eea8833a08,DISK], DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK]]
+3. BP-1213011852-172.18.0.2-1797571244342:blk_1073741828_1004 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+4. BP-1213011852-172.18.0.2-1797571244342:blk_1073741829_1005 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-5f78b906-11eb-48b4-aac7-89eea8833a08,DISK]]
+5. BP-1213011852-172.18.0.2-1797571244342:blk_1073741830_1006 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+6. BP-1213011852-172.18.0.2-1797571244342:blk_1073741831_1007 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK]]
+7. BP-1213011852-172.18.0.2-1797571244342:blk_1073741832_1008 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+8. BP-1213011852-172.18.0.2-1797571244342:blk_1073741833_1009 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+9. BP-1213011852-172.18.0.2-1797571244342:blk_1073741834_1010 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-5f78b906-11eb-48b4-aac7-89eea8833a08,DISK]]
+10. BP-1213011852-172.18.0.2-1797571244342:blk_1073741835_1011 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-5f78b906-11eb-48b4-aac7-89eea8833a08,DISK]]
+11. BP-1213011852-172.18.0.2-1797571244342:blk_1073741836_1012 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK]]
+12. BP-1213011852-172.18.0.2-1797571244342:blk_1073741837_1013 len=67108864 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK]]
+13. BP-1213011852-172.18.0.2-1797571244342:blk_1073741838_1014 len=23608992 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+
+
+Status: HEALTHY
+ Number of data-nodes:	3
+ Number of racks:		1
+ Total dirs:			0
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	896024224 B
+ Total files:	1
+ Total blocks (validated):	14 (avg. block size 64001730 B)
+ Minimally replicated blocks:	14 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	2
+ Average block replication:	2.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Fri Dec 18 05:22:30 UTC 2026 in 19 milliseconds
+
+
+The filesystem under path '/raw/one_month.csv' is HEALTHY
+### one_month_128m.csv
+one_month_128m.csv size=896024224 blocksize=134217728 replication=2
+Connecting to namenode via http://namenode:9870/fsck?ugi=hadoop&files=1&blocks=1&locations=1&path=%2Fraw%2Fone_month_128m.csv
+FSCK started by hadoop (auth:SIMPLE) from /172.18.0.2 for path /raw/one_month_128m.csv at Fri Dec 18 05:22:37 UTC 2026
+
+/raw/one_month_128m.csv 896024224 bytes, replicated: replication=2, 7 block(s):  OK
+0. BP-1213011852-172.18.0.2-1797571244342:blk_1073741839_1015 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+1. BP-1213011852-172.18.0.2-1797571244342:blk_1073741840_1016 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-5f78b906-11eb-48b4-aac7-89eea8833a08,DISK]]
+2. BP-1213011852-172.18.0.2-1797571244342:blk_1073741841_1017 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK]]
+3. BP-1213011852-172.18.0.2-1797571244342:blk_1073741842_1018 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.6:9866,DS-5f78b906-11eb-48b4-aac7-89eea8833a08,DISK]]
+4. BP-1213011852-172.18.0.2-1797571244342:blk_1073741843_1019 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.6:9866,DS-5f78b906-11eb-48b4-aac7-89eea8833a08,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+5. BP-1213011852-172.18.0.2-1797571244342:blk_1073741844_1020 len=134217728 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK], DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK]]
+6. BP-1213011852-172.18.0.2-1797571244342:blk_1073741845_1021 len=90717856 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.5:9866,DS-d4e8e30f-f68e-4046-87e8-d746c13f1f9b,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-4a675169-1a71-44b1-9cb6-fbd9d4c13756,DISK]]
+
+
+Status: HEALTHY
+ Number of data-nodes:	3
+ Number of racks:		1
+ Total dirs:			0
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	896024224 B
+ Total files:	1
+ Total blocks (validated):	7 (avg. block size 128003460 B)
+ Minimally replicated blocks:	7 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	2
+ Average block replication:	2.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Fri Dec 18 05:22:37 UTC 2026 in 7 milliseconds
+
+
+The filesystem under path '/raw/one_month_128m.csv' is HEALTHY

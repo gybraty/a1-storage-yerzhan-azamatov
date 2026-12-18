@@ -1,0 +1,42 @@
+name: bigdata
+
+x-dn: &datanode
+  image: apache/hadoop:3.4.1
+  platform: linux/amd64   # no arm64 build; runs under emulation on Apple Silicon
+  command: ["hdfs", "datanode"]
+  env_file: [./config]
+  depends_on: [namenode]
+
+services:
+  namenode:
+    image: apache/hadoop:3.4.1
+    platform: linux/amd64
+    hostname: namenode
+    command: ["hdfs", "namenode"]
+    env_file: [./config]
+    environment:
+      ENSURE_NAMENODE_DIR: "/tmp/hadoop-root/dfs/name"
+    ports: ["9870:9870"]
+    volumes: ["./data:/data-local"]
+
+  datanode1: { <<: *datanode, hostname: datanode1 }
+  datanode2: { <<: *datanode, hostname: datanode2 }
+  datanode3: { <<: *datanode, hostname: datanode3 }
+
+  minio:
+    image: cgr.dev/chainguard/minio:latest
+    command: ["server", "/data", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin123
+    ports: ["9000:9000", "9001:9001"]
+
+  spark:
+    image: quay.io/jupyter/pyspark-notebook:latest
+    mem_limit: 13g   # if Spark overuses memory, only this container is OOM-killed, not the DataNodes
+    ports: ["8888:8888", "4040:4040"]
+    volumes:
+      - ./notebooks:/home/jovyan/work
+      - ./data:/home/jovyan/data
+      - ./results:/home/jovyan/results
+    depends_on: [namenode, minio]

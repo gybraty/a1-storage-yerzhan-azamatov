@@ -1,0 +1,21 @@
+== Physical Plan ==
+* Filter (3)
++- * ColumnarToRow (2)
+   +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [20]: [VendorID#4982, tpep_pickup_datetime#4983, tpep_dropoff_datetime#4984, passenger_count#4985, trip_distance#4986, RatecodeID#4987, store_and_fwd_flag#4988, PULocationID#4989, DOLocationID#4990, payment_type#4991, fare_amount#4992, extra#4993, mta_tax#4994, tip_amount#4995, tolls_amount#4996, improvement_surcharge#4997, total_amount#4998, congestion_surcharge#4999, airport_fee#5000, pickup_date#5001]
+Batched: true
+Location: InMemoryFileIndex [hdfs://namenode:8020/bench/layout_none]
+PushedFilters: [IsNotNull(pickup_date), GreaterThanOrEqual(pickup_date,2019-02-04), LessThanOrEqual(pickup_date,2019-02-10)]
+ReadSchema: struct<VendorID:int,tpep_pickup_datetime:timestamp,tpep_dropoff_datetime:timestamp,passenger_count:int,trip_distance:double,RatecodeID:int,store_and_fwd_flag:string,PULocationID:int,DOLocationID:int,payment_type:int,fare_amount:double,extra:double,mta_tax:double,tip_amount:double,tolls_amount:double,improvement_surcharge:double,total_amount:double,congestion_surcharge:double,airport_fee:double,pickup_date:date>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [20]: [VendorID#4982, tpep_pickup_datetime#4983, tpep_dropoff_datetime#4984, passenger_count#4985, trip_distance#4986, RatecodeID#4987, store_and_fwd_flag#4988, PULocationID#4989, DOLocationID#4990, payment_type#4991, fare_amount#4992, extra#4993, mta_tax#4994, tip_amount#4995, tolls_amount#4996, improvement_surcharge#4997, total_amount#4998, congestion_surcharge#4999, airport_fee#5000, pickup_date#5001]
+
+(3) Filter [codegen id : 1]
+Input [20]: [VendorID#4982, tpep_pickup_datetime#4983, tpep_dropoff_datetime#4984, passenger_count#4985, trip_distance#4986, RatecodeID#4987, store_and_fwd_flag#4988, PULocationID#4989, DOLocationID#4990, payment_type#4991, fare_amount#4992, extra#4993, mta_tax#4994, tip_amount#4995, tolls_amount#4996, improvement_surcharge#4997, total_amount#4998, congestion_surcharge#4999, airport_fee#5000, pickup_date#5001]
+Condition : ((isnotnull(pickup_date#5001) AND (pickup_date#5001 >= 2019-02-04)) AND (pickup_date#5001 <= 2019-02-10))
+
+
